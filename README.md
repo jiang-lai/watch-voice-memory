@@ -55,7 +55,7 @@ flowchart LR
 ### 第 2 步：克隆并一键安装（Mac 端）
 
 ```bash
-git clone https://github.com/asikamonaadore-cmd/watch-voice-memory.git
+git clone https://github.com/jiang-lai/watch-voice-memory.git
 cd watch-voice-memory
 chmod +x scripts/install.sh scripts/uninstall.sh
 ./scripts/install.sh

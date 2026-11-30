@@ -37,7 +37,7 @@ flowchart LR
 1. **Watch Setup**: Map your Apple Watch Ultra Action Button (or a Watch Face complication) to native **Voice Memos**, and enable iCloud sync for Voice Memos on Watch, iPhone, and Mac.
 2. **Install on Mac**:
    ```bash
-   git clone https://github.com/asikamonaadore-cmd/watch-voice-memory.git
+   git clone https://github.com/jiang-lai/watch-voice-memory.git
    cd watch-voice-memory
    chmod +x scripts/install.sh scripts/uninstall.sh
    ./scripts/install.sh
