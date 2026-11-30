@@ -1,0 +1,34 @@
+# Personal recordings & transcripts (NEVER commit!)
+transcripts/
+*.m4a
+*.qta
+*.wav
+*.mp3
+*.aac
+*.mp4
+*.mov
+
+# Personal runtime config, state & logs
+config.json
+state.json
+*.json.tmp
+*.md.tmp
+logs/
+*.log
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# macOS & IDE noise
+.DS_Store
+.AppleDouble
+.LSOverride
+.idea/
+.vscode/
+.env
+.env.*

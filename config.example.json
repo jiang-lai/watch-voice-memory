@@ -1,0 +1,30 @@
+{
+  "engine": "qwen",
+  "model": "Qwen/Qwen3-ASR-1.7B",
+  "language": null,
+  "hotwords": [
+    "Apple Watch",
+    "Vibe Coding",
+    "AI Native",
+    "AIGC",
+    "Agent",
+    "MCP",
+    "Prompt",
+    "Context",
+    "Claude",
+    "Gemini",
+    "Cursor",
+    "Obsidian",
+    "Markdown",
+    "GitHub",
+    "ROI",
+    "PRD",
+    "复盘"
+  ],
+  "voice_memos_dir": "~/Library/Group Containers/group.com.apple.VoiceMemos.shared/Recordings",
+  "output_dir": "./transcripts",
+  "poll_interval_sec": 3,
+  "stability_wait_sec": 6,
+  "min_file_bytes": 4096,
+  "notify_on_complete": true
+}

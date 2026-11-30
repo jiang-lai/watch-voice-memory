@@ -1,0 +1,12 @@
+---
+description: Read and analyze local Apple Watch voice transcripts from Watch Voice Memory
+globs:
+alwaysApply: false
+---
+
+When the user asks to read, summarize, or review recent voice memos / Apple Watch recordings:
+
+1. Read the latest `.md` file(s) from `<PATH_TO_WATCH_VOICE_MEMORY>/transcripts/` (sorted by filename `YYYY-MM-DD_HHMM_*.md` and modification time).
+2. If the user just stopped recording and the file is missing, check `<PATH_TO_WATCH_VOICE_MEMORY>/logs/watcher.log` to verify sync/transcription progress.
+3. Treat `transcripts/` as a strictly read-only raw archive; never overwrite original transcript files.
+4. When the user points out a misrecognized domain term or proper noun, append the correct term to `hotwords` in `<PATH_TO_WATCH_VOICE_MEMORY>/config.json`.
